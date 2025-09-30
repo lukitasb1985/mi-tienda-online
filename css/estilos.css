@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Colores y variables para el modo CLARO */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --background-color: #f8f0e3; /* Fondo color crema */
+    --card-background: #ffffff;
+    --text-color: #333333;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Colores y variables para el modo OSCURO */
+body.dark-mode {
+    --primary-color: #95a5a6;
+    --secondary-color: #3498db;
+    --background-color: #1a202c; /* Fondo oscuro */
+    --card-background: #2d3748;
+    --text-color: #e2e8f0;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.navbar {
+    box-shadow: var(--shadow-light);
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary-color) !important;
+    transition: color 0.4s ease;
+}
+
+.nav-link {
+    font-weight: 600;
+    transition: color 0.4s ease;
+}
+
+h1, h2 {
+    color: var(--primary-color);
+    font-weight: 700;
+    transition: color 0.4s ease;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-img-top {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+
+.footer {
+    background-color: var(--card-background);
+    color: var(--text-color);
+    box-shadow: var(--shadow-light);
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.theme-switcher {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--card-background);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-light);
+    z-index: 1000;
+    transition: background-color 0.4s ease, color 0.4s ease, transform 0.2s ease;
+}
+
+.theme-switcher:hover {
+    transform: scale(1.1);
+}
